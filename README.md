@@ -1,4 +1,3 @@
-Here is the raw Markdown text. You can copy and paste this directly into your `README.md` file (you may want to remove the `[cite: 1]` references before committing it to your repository).
 
 ```markdown
 # 🚀 HACKAI
