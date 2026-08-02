@@ -1,0 +1,6 @@
+{
+  "name": "HACKAI",
+  "description": "Autonomous Multi-Agent AI Operating System for Hackathons. Turn problem statements into winning submissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
