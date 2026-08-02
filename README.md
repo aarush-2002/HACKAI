@@ -1,28 +1,26 @@
-
-```markdown
 # 🚀 HACKAI
 
-> **From Problem Statement to Winning Hackathon Submission.**[cite: 1]
+> **From Problem Statement to Winning Hackathon Submission.**
 
-**HACKAI** is an Autonomous Multi-Agent AI Platform that transforms hackathon problem statements into complete, judge-validated execution strategies in under 30 seconds[cite: 1]. Think of it as an AI hackathon team that never sleeps[cite: 1].
+**HACKAI** is an Autonomous Multi-Agent AI Platform that transforms hackathon problem statements into complete, judge-validated execution strategies in under 30 seconds. Think of it as an AI hackathon team that never sleeps.
 
 ---
 
 ## 📖 Overview
 
-Hackathons move fast. Most teams spend their first several hours trying to understand the problem, researching competitors, designing the architecture, deciding the tech stack, preparing documentation, and creating presentations before writing meaningful code[cite: 1]. 
+Hackathons move fast. Most teams spend their first several hours trying to understand the problem, researching competitors, designing the architecture, deciding the tech stack, preparing documentation, and creating presentations before writing meaningful code. 
 
-HACKAI automates that entire planning process[cite: 1]. Instead of acting like a chatbot, HACKAI behaves like an autonomous AI team where multiple specialized agents collaborate sequentially through a Directed Acyclic Graph (DAG) pipeline[cite: 1]. 
+HACKAI automates that entire planning process. Instead of acting like a chatbot, HACKAI behaves like an autonomous AI team where multiple specialized agents collaborate sequentially through a Directed Acyclic Graph (DAG) pipeline. 
 
-Upload your problem statement brief, and receive a complete, downloadable project strategy[cite: 1]. Less planning. More building[cite: 1].
+Upload your problem statement brief, and receive a complete, downloadable project strategy. Less planning. More building.
 
 ---
 
 ## 🤖 Meet the 7-Agent Pipeline
 
-HACKAI utilizes a multi-agent workflow where each agent specializes in a distinct hackathon phase[cite: 1]:
+HACKAI utilizes a multi-agent workflow where each agent specializes in a distinct hackathon phase:
 
-*   🧭 **Planner Agent:** Deconstructs challenge specifications, extracts constraints, and formulates milestone deliverables[cite: 1].
+*   🧭 **Planner Agent:** Deconstructs challenge specifications, extracts constraints, and formulates milestone deliverables.
 *   🔍 **Research Agent:** Scours competitor landscapes, identifies market gaps, and cites foundational AI research[cite: 1].
 *   💡 **Innovation Agent:** Brainstorms blue-ocean feature sets, high-impact value props, and defensible tech differentiators[cite: 1].
 *   🏗 **Architecture Agent:** Designs node data-flow graphs, component hierarchies, and server/client boundary architecture[cite: 1].
@@ -74,66 +72,51 @@ Follow these instructions to set up the HACKAI operating system locally[cite: 1]
    git clone [https://github.com/your-username/hackai.git](https://github.com/your-username/hackai.git)
    cd hackai
 
-```
+   Install dependencies:
 
-2. **Install dependencies:**
-```bash
+Bash
 npm install
+Configure environment variables:
+Create a .env file in the root directory (you can copy from .env.example)[cite: 1]:
 
-```
-
-
-3. **Configure environment variables:**
-Create a `.env` file in the root directory (you can copy from `.env.example`):
-
-
-```env
+Code snippet
 GEMINI_API_KEY="your_gemini_api_key_here"
 PORT=3000
+Start the development server:
 
-```
-
-
-4. **Start the development server:**
-```bash
+Bash
 npm run dev
+Open your browser and navigate to the local host port indicated in your terminal to start generating your hackathon strategy[cite: 1].
 
-```
+📦 Generated Deliverables
+Everything HACKAI generates can be exported directly during your hackathon. The system provides[cite: 1]:
 
+Research & Competitor Analysis Reports
 
-5. Open your browser and navigate to the local host port indicated in your terminal to start generating your hackathon strategy.
+[cite: 1]
 
+Production-Ready README.md
 
+[cite: 1]
 
----
+System Architecture JSON Schemas
 
-## 📦 Generated Deliverables
+[cite: 1]
 
-Everything HACKAI generates can be exported directly during your hackathon. The system provides:
+Pitch Deck Presentations & Scripts
 
-* **Research & Competitor Analysis Reports**
+[cite: 1]
 
-* **Production-Ready README.md**
+Judge Evaluation Briefs
 
-* **System Architecture JSON Schemas**
+[cite: 1]
 
-* **Pitch Deck Presentations & Scripts**
+🤝 Contributing
+Contributions, ideas, and feature requests are always welcome. Feel free to open an issue or submit a pull request[cite: 1].
 
-* **Judge Evaluation Briefs**
+📄 License
+Licensed under the MIT License[cite: 1].
 
+Built with ❤️ for Hackathon Teams.
 
----
-
-## 🤝 Contributing
-
-Contributions, ideas, and feature requests are always welcome. Feel free to open an issue or submit a pull request.
-
-## 📄 License
-
-Licensed under the MIT License.
-
-***Built with ❤️ for Hackathon Teams.***
-
-```
-
-```
+[cite: 1]
