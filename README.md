@@ -72,51 +72,66 @@ Follow these instructions to set up the HACKAI operating system locally[cite: 1]
    git clone [https://github.com/your-username/hackai.git](https://github.com/your-username/hackai.git)
    cd hackai
 
-   Install dependencies:
+```
 
-Bash
+2. **Install dependencies:**
+```bash
 npm install
-Configure environment variables:
-Create a .env file in the root directory (you can copy from .env.example)[cite: 1]:
 
-Code snippet
+```
+
+
+3. **Configure environment variables:**
+Create a `.env` file in the root directory (you can copy from `.env.example`):
+
+
+```env
 GEMINI_API_KEY="your_gemini_api_key_here"
 PORT=3000
-Start the development server:
 
-Bash
+```
+
+
+4. **Start the development server:**
+```bash
 npm run dev
-Open your browser and navigate to the local host port indicated in your terminal to start generating your hackathon strategy[cite: 1].
 
-📦 Generated Deliverables
-Everything HACKAI generates can be exported directly during your hackathon. The system provides[cite: 1]:
+```
 
-Research & Competitor Analysis Reports
 
-[cite: 1]
+5. Open your browser and navigate to the local host port indicated in your terminal to start generating your hackathon strategy.
 
-Production-Ready README.md
 
-[cite: 1]
 
-System Architecture JSON Schemas
+---
 
-[cite: 1]
+## 📦 Generated Deliverables
 
-Pitch Deck Presentations & Scripts
+Everything HACKAI generates can be exported directly during your hackathon. The system provides:
 
-[cite: 1]
+* **Research & Competitor Analysis Reports**
 
-Judge Evaluation Briefs
+* **Production-Ready README.md**
 
-[cite: 1]
+* **System Architecture JSON Schemas**
 
-🤝 Contributing
-Contributions, ideas, and feature requests are always welcome. Feel free to open an issue or submit a pull request[cite: 1].
+* **Pitch Deck Presentations & Scripts**
 
-📄 License
-Licensed under the MIT License[cite: 1].
+* **Judge Evaluation Briefs**
 
-Built with ❤️ for Hackathon Teams.
 
-[cite: 1]
+---
+
+## 🤝 Contributing
+
+Contributions, ideas, and feature requests are always welcome. Feel free to open an issue or submit a pull request.
+
+## 📄 License
+
+Licensed under the MIT License.
+
+***Built with ❤️ for Hackathon Teams.***
+
+```
+
+```
